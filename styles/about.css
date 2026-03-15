@@ -1,0 +1,415 @@
+.body{
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+    box-sizing: border-box;
+    background-size: contain;
+    font-family: sans-serif;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    background-color: #262626;
+    cursor: pointer;
+}
+.diagram{
+    display: flex; 
+    padding-left: 50px;
+}
+.first{
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+.second{
+    color: rgb(228, 228, 228);
+    font-size: 20px;
+    padding-left: 2px;
+    font-weight: lighter;
+}
+.order{
+    margin-right: 5%;
+    align-content: center;
+}
+.buy{
+    padding: 8px 20px;
+    background-color: #82b440;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.buy:hover{
+    opacity: 0.9;
+}
+.image{
+    height: 20px;
+    padding-top: 22px;
+}
+.slider{
+    position: relative;
+    background-image: url(/images/sky.jpg);
+    background-position: center;
+    background-size: cover;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 580px;
+}
+.slider::before{
+    position: absolute;
+    content: "";
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.5; 
+}
+.flash{
+    display: flex;
+    justify-content: space-between;
+    align-items: "";
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 100px;
+    position: relative;
+    opacity: 1;
+    transition: 0.5s ease;
+}
+.list{
+    display: none;
+}
+.list.toggle{
+    display: block;
+}
+.list ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-transform: uppercase;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    z-index: 999;
+    padding: 85px 0px 0px 0px;
+    transition: 0.5s ease;
+}
+.list li{
+    padding: 22px;
+    list-style: none;    
+}
+.list a{
+    text-decoration: none;
+    color: rgb(167, 167, 167);
+    transition: 0.5s ease;
+    cursor: pointer;
+    font-size: 21px;
+}
+.list a:hover{
+    color: white;
+}
+.fa-x{
+    position: absolute;
+    top: 50px;
+    margin-left: 7rem;
+    margin-top: 16.5rem;
+    font-size: 28px;
+}
+.fa-list-ul{
+    font-size: 28px;
+    color: white;
+}
+.place{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.place h3{
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+.place p{
+    color: white;
+}
+.office{
+    display: flex;
+    padding: 100px;
+}
+.flow{
+    padding-left: 25px;
+}
+.flow h3{
+    color: rgb(65, 65, 65);
+    font-weight: bold;
+    font-size: 28px;
+}
+.flow p{
+    color: gray;
+    font-size: 19px;
+}
+.finger{
+    background-image: url(/images/kite.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    width: 100%;
+}
+.finger::before{
+    content: "";
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 1;
+    opacity: 0.9;
+}
+.sky{
+    display: flex;
+    padding: 150px 100px;
+}
+.wisdom{
+    color: rgb(219, 219, 219);
+    position: relative;
+    z-index: 1;
+}
+.wisdom h1{
+    font-size: 38px;
+}
+.wisdom p{
+    padding-bottom: 30px;
+}
+.prospect h2{
+    font-size: 14px;
+    padding-top: 20px;
+}
+.try{
+    width: 550px;
+    height: 10px;
+    background: gray;
+    border-radius: 5px; 
+    position: relative;  
+}
+.try span{
+    float: right;
+    margin-top: -25px;
+    font-weight: bold;
+}
+.try div{
+    height: 10px;
+    width: 0%;
+    /* background-color: white; */
+    border-radius: 5px;
+}
+.web-developer{
+    animation: web-development 1s linear forwards;
+    background-color: white;
+}
+.destiny{
+    animation: web-design 1s linear forwards;
+    background-color: white;
+}
+.grammy{
+    animation: graphic-design 1s linear forwards;
+    background-color: white;
+}
+.brand{
+    animation: branding 1s linear forwards;
+    background-color: white;
+}
+.apart{
+    animation: apps-design 1s linear forwards;
+    background-color: white;
+} 
+@keyframes web-development{
+    100%{
+        width: 75%;
+    }
+}
+@keyframes web-design{
+    100%{
+        width: 90%;
+    }
+}
+@keyframes graphic-design{
+    100%{
+        width: 95%;
+    }
+}
+@keyframes branding{
+    100%{
+        width: 70%;
+    }
+}
+@keyframes apps-design{
+    100%{
+        width: 60%;
+    }
+}
+.laptop{
+    position: relative;
+    z-index: 1;
+    padding-left: 20px;
+    padding-top: 50px;
+}
+.member{
+    display: flex;
+    column-gap: 30px;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 0px;
+}
+.web{
+    box-shadow: -2px 2px 10px rgb(199, 199, 199);
+}
+.web p{
+    text-transform: capitalize;
+    color: rgb(94, 93, 93);
+}
+.web h3{
+    text-transform: capitalize;
+    color: rgb(64, 64, 64);
+}
+.map{
+    position: relative;
+}
+.steam{
+    position: absolute;
+    top: 0;
+    background-color: black;
+    width: 45%;
+    height: 79%;
+    opacity: 0.8;
+    z-index: 1;
+    color: white;
+    padding-left: 100px;
+    padding-top: 90px;
+}
+.street{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.street p{
+    padding-left: 20px;
+}
+.fast{
+    display: flex;
+    column-gap: 15px;
+    padding-top: 20px;
+}
+.fa-facebook-f{
+    padding: 12px;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    border: 1px ridge white;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.fa-facebook-f:hover{
+    background-color: lightskyblue;
+    border: none;
+}
+.fa-twitter{
+    padding: 12px;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 1px ridge white;
+}
+.fa-twitter:hover{
+    background-color: lightskyblue;
+    border: none;
+}
+.fa-globe{
+    padding: 12px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-globe:hover{
+    background-color: lightskyblue;
+    border: none;
+}
+.fa-pinterest-p{
+    padding: 12px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-pinterest-p:hover{
+    background-color: lightskyblue;
+    border: none;
+}
+.fa-linkedin-in{
+    padding: 12px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-linkedin-in:hover{
+    background-color: lightskyblue;
+    border: none;
+}
+.foot{
+    text-align: center;
+}
+
+/* @media query */
+@media (max-width:799px) {
+    .office{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 100px 10px 100px 10px;
+    }
+    .flow{
+        text-align: center;
+    }
+    .sky{
+        display: flex;
+        flex-direction: column;
+        padding: 100px 8px 100px 10px;
+        align-items: center;
+    }
+    .laptop{
+        padding: 80px 0px 20px 0px;
+    }
+    .member{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 30px;
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+}

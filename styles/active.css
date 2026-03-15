@@ -1,0 +1,555 @@
+.body{
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+    box-sizing: border-box;
+    background-size: contain;
+    font-family: sans-serif;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    z-index: 20;
+    background-color: #262626;
+    cursor: pointer;
+}
+.diagram{
+    display: flex; 
+    /* position: relative; */
+    padding-left: 50px;
+}
+.first{
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+.second{
+    color: rgb(228, 228, 228);
+    font-size: 20px;
+    padding-left: 2px;
+    font-weight: lighter;
+}
+.order{
+    margin-right: 5%;
+    align-content: center;
+}
+.buy{
+    padding: 8px 20px;
+    background-color: #82b440;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.buy:hover{
+    opacity: 0.9;
+}
+.image{
+    height: 20px;
+    padding-top: 22px;
+}
+.slider{
+    position: relative;
+    background-image: url(/images/slider3.jpg);
+    background-position: center;
+    background-size: cover;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 700px;
+}
+.flash{
+    display: flex;
+    justify-content: space-between;
+    align-items: "";
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 100px;
+}
+.list{
+    display: none;
+}
+.list.toggle{
+    display: block;
+}
+.list ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-transform: uppercase;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    z-index: 999;
+    padding: 85px 0px 0px 0px;
+    transition: 0.5s ease;
+}
+.list li{
+    list-style: none; 
+    padding: 22px;
+}
+.list a{
+    text-decoration: none;
+    color: rgb(167, 167, 167);
+    transition: 0.4s ease;
+    cursor: pointer;
+    font-size: 21px;  
+}
+.list a:hover{
+    color: white;
+}
+.fa-x{
+    position: absolute;
+    top: 50px;
+    margin-left: 7rem;
+    margin-top: 16.5rem;
+    font-size: 28px;
+}
+.fa-list-ul{
+    font-size: 28px;
+    color: white;
+} 
+.place{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.place h3{
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+.place h1{
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+}
+.place p{
+    color: white;
+}
+.place button{
+    padding: 15px 45px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.place button:hover{
+    color: white;
+    background-color: rgb(43, 42, 42);
+    border: 1px ridge white;
+}
+.shut{
+    display: flex;
+    padding: 100px;
+    background-color: whitesmoke;
+}
+.bright{
+    position: relative;
+}
+.pest{
+    position: absolute;
+    /* background-color: blue; */
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fa-play{
+    border-radius: 50%;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-size: 25px;
+    padding: 10px;
+    color: lightskyblue;
+    margin-bottom: 30px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.fa-play:hover{
+    background-color: lightskyblue;
+    color: white;
+}
+.fist{
+    padding-left: 25px;
+}
+.fist h1{
+    font-size: 35px;
+    color: rgb(70, 69, 69);
+    font-weight: bold; 
+    position: relative;   
+}
+.fist h1::after{
+    content: "";
+    position: absolute;
+    bottom: -28px;
+    left: 6px;
+    height: 1px;
+    width: 100px;
+    background: orange;
+}
+.fist span{
+    color: rgb(100, 100, 100);
+}
+.lorem{
+    color: rgb(105, 105, 105);
+    font-weight: bold;
+    font-size: 19px;
+    margin-top: 70px;
+}
+.dolor{
+    color: gray;
+    text-align: justify;
+    margin-top: 30px;
+    font-size: 15px;
+}
+.fist button{
+    padding: 15px 45px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 50px;
+    background-color: white;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.fist button:hover{
+    color: white;
+    background-color: black;
+}
+.shut-down{
+    display: flex;
+    padding: 100px;
+    column-gap: 20px;
+}
+.icons{
+    text-align: center;
+    padding: 30px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.icons:hover{
+    box-shadow: 5px 5px 18px rgba(0,0,0,0.2);
+}
+.icons h3{
+    text-transform: capitalize;
+    font-weight: lighter;
+    color: rgb(54, 54, 54);
+    font-size: 22px;
+}
+.icons p{
+    color: rgb(105, 105, 105);
+    font-weight: lighter;
+    text-align: justify;
+    text-align: center;
+}
+.counter{
+    background-image: url(/images/sea.jpg);
+    width: 100%;
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+.counter::before{
+    content: "";
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0.6;
+}
+.outer{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: gray;
+    position: relative;
+    padding: 35px;
+    box-shadow: -10px 10px 15px rgb(105, 105, 105);
+}
+.inner{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(160, 159, 159);
+    position: absolute;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 10px -10px 15px rgb(105, 105, 105);
+}
+.plot{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+.plot i{
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+.count{
+    font-size: 35px;
+}
+.prosper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px;
+}
+.work{
+    font-size: 25px;
+    color: rgb(51, 51, 51);
+    position: relative;
+}
+.work::after{
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 6px;
+    height: 1px;
+    width: 100px;
+    background: orange;
+}
+.contain{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 50px;
+}
+.contain li{
+    list-style: none;
+}
+.contain a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.all{
+    color: orange;
+}
+.core{
+    color: rgb(100, 100, 100);
+    transition: 0.8s ease;
+}
+.core:hover{
+    color: orange;
+}
+.graphics{
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 4px;
+    justify-content: center;
+    padding: 0px 10px 80px 10px;
+}
+.light{
+    position: relative; 
+}
+.fee{
+    position: absolute;
+    color: white;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-transform: capitalize;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+.fee:hover{
+    opacity: 1;
+}
+.fa-xmark{
+    border-radius: 50%;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-size: 30px;
+    padding: 10px;
+    color: orange;
+    margin-bottom: 30px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.fa-xmark:hover{
+    color: white;
+    background-color: orange;
+}
+.fee p{
+    margin: 0;
+}
+.fee h3{
+    margin: 0;
+    padding: 8px;
+    font-weight: bold;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+.fee h3:hover{
+    color: orange;
+}
+.footer-up{
+    background-color: rgb(46, 46, 46);
+    text-align: center;
+    padding: 80px;
+}
+.crime{
+    color: white;
+    margin-top: 40px;
+}
+.font{
+    color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    column-gap: 15px;
+    margin-top: 40px;
+}
+.fa-facebook-f{
+    padding: 14px;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    border: 1px ridge white;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.fa-facebook-f:hover{
+    background-color: orange;
+    border: none;
+}
+.fa-twitter{
+    padding: 14px;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 1px ridge white;
+}
+.fa-twitter:hover{
+    background-color: orange;
+    border: none;
+}
+.fa-globe{
+    padding: 14px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-globe:hover{
+    background-color: orange;
+    border: none;
+}
+.fa-pinterest-p{
+    padding: 14px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-pinterest-p:hover{
+    background-color: orange;
+    border: none;
+}
+.fa-linkedin-in{
+    padding: 14px;
+    border-radius: 50%;
+    border: 1px ridge white;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.fa-linkedin-in:hover{
+    background-color: orange;
+    border: none;
+}
+.footer-down{
+    text-align: center;
+    background-color: rgb(37, 37, 37);
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+/* @media query */
+@media (max-width:799px) {
+    .shut{
+        display: flex;
+        flex-direction: column;
+        padding: 100px 20px 100px 20px ;
+    }
+    .fist{
+        text-align: center;
+    }
+    .fist h1{
+        font-size: 35px;
+        color: rgb(70, 69, 69);
+        font-weight: bold; 
+        position: relative;  
+        
+    }
+    .fist h1::after{
+        content: "";
+        position: absolute;
+        bottom: -28px;
+        height: 1px;
+        width: 100px;
+        background: orange;
+        margin-left: 215px;
+    }
+
+    .shut-down{
+        display: flex;
+        flex-direction: column;
+    }
+    .counter{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height: 800px;
+    }
+    .work h1{
+        font-size: 30px;
+    }
+    .contain{
+        display: flex;
+        justify-content: space-between;
+        column-gap: 15px;
+    }
+    .prosper{
+        padding: 40px 8px 40px 8px;
+    }
+}
